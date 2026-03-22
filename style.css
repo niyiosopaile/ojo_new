@@ -1,0 +1,18 @@
+.pitch-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3em;
+  background: #333; /* Dark background outside the pitch */
+}
+
+.pitch {
+  width: 850px;
+  height: 550px;
+  background-color: #539A46; /* Green field color */
+  border: 3px solid #ffffff; /* White field lines */
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Add more CSS for center circle, penalty boxes, etc., using pseudo-elements or additional divs */
